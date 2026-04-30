@@ -1,563 +1,324 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-br">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Quando meu marido não obedece ao SENHOR | Grace Tulipe</title>
-<meta name="description" content="Ebook cristão para esposas de homens cristãos que não vivem como Cristo. Descubra o conceito do 'Deus Sogro' e reconstrua sua identidade em Cristo.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{
-  --bege:#F5F1EA; --bege-escuro:#EBE4D7;
-  --azul:#2B4A5C; --azul-escuro:#1E3644;
-  --dourado:#B8935A; --dourado-claro:#D4B886;
-  --texto:#3A3A3A; --branco:#FFFFFF;
-  --vermelho:#8B3A3A;
-}
-*{margin:0;padding:0;box-sizing:border-box;}
-html{scroll-behavior:smooth;}
-body{font-family:'Inter',sans-serif;background:var(--bege);color:var(--texto);line-height:1.6;font-weight:300;-webkit-font-smoothing:antialiased;}
-h1,h2,h3,h4{font-family:'Playfair Display',serif;color:var(--azul);font-weight:600;line-height:1.25;}
-a{color:inherit;text-decoration:none;}
-img{max-width:100%;display:block;}
-.container{max-width:1100px;margin:0 auto;padding:0 20px;}
-header{background:var(--branco);padding:18px 0;border-bottom:1px solid var(--bege-escuro);position:sticky;top:0;z-index:100;}
-.header-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;}
-.logo{font-family:'Playfair Display',serif;font-size:1.3rem;color:var(--azul);font-style:italic;}
-nav ul{display:flex;gap:28px;list-style:none;font-size:.9rem;flex-wrap:wrap;}
-nav a{color:var(--azul);transition:color .2s;}
-nav a:hover{color:var(--dourado);}
-.urgencia{background:var(--azul);color:var(--branco);padding:14px 20px;text-align:center;font-size:.9rem;}
-.urgencia strong{color:var(--dourado-claro);}
-.timer{display:inline-flex;gap:8px;margin-left:8px;font-weight:600;}
-.timer span{background:rgba(255,255,255,.12);padding:4px 10px;border-radius:3px;min-width:42px;display:inline-block;}
-.hero{padding:60px 0 50px;}
-.hero-tag{display:block;text-align:center;font-size:.75rem;letter-spacing:3px;color:var(--dourado);text-transform:uppercase;margin-bottom:18px;}
-.livro-titulo{text-align:center;margin-bottom:28px;}
-.livro-nome{font-family:'Playfair Display',serif;font-size:clamp(1.4rem,3.2vw,2rem);color:var(--azul);font-weight:700;font-style:italic;margin-bottom:8px;line-height:1.2;}
-.livro-sub{font-family:'Playfair Display',serif;font-size:1rem;color:var(--dourado);font-style:italic;font-weight:400;}
-.hero h1{font-size:clamp(1.6rem,4vw,2.6rem);max-width:820px;margin:0 auto 22px;font-style:italic;text-align:center;}
-.hero-sub{max-width:620px;margin:0 auto 40px;font-size:1.05rem;color:#555;text-align:center;}
-.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;}
-.hero-img{background:var(--bege-escuro);padding:40px 20px;border-radius:4px;box-shadow:0 20px 60px rgba(43,74,92,.15);text-align:center;}
-.hero-img img{max-height:460px;margin:0 auto;filter:drop-shadow(0 15px 25px rgba(0,0,0,.25));}
-.preco-box{background:var(--branco);padding:30px;border-radius:4px;border:1px solid var(--bege-escuro);margin-bottom:18px;}
-.preco-tag{display:inline-block;background:var(--dourado);color:#fff;padding:4px 12px;font-size:.7rem;letter-spacing:2px;text-transform:uppercase;border-radius:2px;margin-bottom:12px;}
-.preco-old{color:#999;text-decoration:line-through;font-size:1rem;display:block;margin-bottom:4px;}
-.preco-new{font-family:'Playfair Display',serif;font-size:2.8rem;color:var(--azul);font-weight:700;line-height:1;}
-.preco-new small{font-size:1.1rem;vertical-align:super;margin-right:4px;}
-.preco-parc{font-size:.85rem;color:#666;margin-top:6px;}
-.btn-primary{display:inline-block;width:100%;text-align:center;background:var(--azul);color:var(--branco);padding:18px 30px;font-family:'Inter',sans-serif;font-weight:500;letter-spacing:1.5px;text-transform:uppercase;font-size:.85rem;border:none;cursor:pointer;transition:all .3s;border-radius:2px;}
-.btn-primary:hover{background:var(--dourado);transform:translateY(-2px);box-shadow:0 10px 25px rgba(184,147,90,.3);}
-.aviso{font-size:.8rem;color:#666;margin-top:14px;text-align:center;}
-.aviso-horario{font-size:.8rem;color:#555;background:var(--bege-escuro);padding:10px 14px;border-radius:3px;margin-top:10px;text-align:center;border-left:3px solid var(--dourado);}
-.aviso-horario strong{color:var(--azul);}
-section{padding:80px 0;}
-.section-tag{display:block;text-align:center;font-size:.75rem;letter-spacing:3px;color:var(--dourado);text-transform:uppercase;margin-bottom:14px;}
-.section-title{text-align:center;font-size:clamp(1.6rem,3.5vw,2.3rem);margin-bottom:50px;font-style:italic;max-width:780px;margin-left:auto;margin-right:auto;}
-.passos-section{background:var(--branco);}
-.passos{display:grid;grid-template-columns:1fr;gap:28px;max-width:680px;margin:0 auto;}
-.passo{border:1px solid var(--bege-escuro);padding:34px 28px;border-radius:4px;position:relative;background:var(--bege);}
-.passo-num{position:absolute;top:-18px;left:24px;background:var(--dourado);color:#fff;width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-weight:700;font-size:1.1rem;}
-.passo h3{font-size:1.2rem;margin-bottom:18px;}
-.form-group{margin-bottom:14px;}
-.form-group label{display:block;font-size:.75rem;margin-bottom:6px;color:#666;letter-spacing:1.5px;text-transform:uppercase;}
-.form-group input{width:100%;padding:14px;border:1px solid var(--bege-escuro);background:var(--branco);font-family:'Inter',sans-serif;font-size:1rem;border-radius:2px;transition:border .2s;}
-.form-group input:focus{outline:none;border-color:var(--dourado);}
-.pix-box{background:var(--branco);padding:20px;border-radius:3px;margin:14px 0;border:1px dashed var(--dourado);}
-.pix-label{font-size:.7rem;text-transform:uppercase;letter-spacing:2px;color:#888;margin-bottom:6px;}
-.pix-valor{font-family:'Inter',sans-serif;font-size:.95rem;color:var(--azul);word-break:break-all;margin-bottom:12px;font-weight:600;}
-.btn-copy{background:transparent;border:1px solid var(--azul);color:var(--azul);padding:9px 18px;font-size:.72rem;letter-spacing:1.5px;text-transform:uppercase;cursor:pointer;border-radius:2px;transition:all .2s;font-family:'Inter',sans-serif;font-weight:500;}
-.btn-copy:hover{background:var(--azul);color:#fff;}
-.valor-pix{font-family:'Playfair Display',serif;font-size:1.8rem;color:var(--azul);font-weight:700;text-align:center;margin:12px 0;}
-.msg-feedback{font-size:.8rem;color:#2a7a3f;margin-top:6px;display:none;}
-.msg-feedback.show{display:block;}
-.valor-section{background:var(--bege);}
-.valor-grid{max-width:780px;margin:0 auto;text-align:center;}
-.valor-grid p{font-size:1.08rem;margin-bottom:22px;color:#444;}
-.valor-grid em{font-style:italic;color:var(--azul);font-weight:500;}
-.destaque-sogro{background:var(--branco);border-left:4px solid var(--dourado);padding:36px;margin-top:50px;text-align:left;border-radius:2px;box-shadow:0 10px 30px rgba(43,74,92,.06);}
-.destaque-sogro h3{font-size:1.5rem;margin-bottom:14px;font-style:italic;}
-.destaque-sogro p{font-size:1rem;color:#444;}
-.beneficios-section{background:var(--branco);}
-.partes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:25px;margin-bottom:70px;}
-.parte{background:var(--bege);padding:34px 26px;border-radius:4px;border-top:3px solid var(--dourado);}
-.parte-num{font-family:'Playfair Display',serif;font-style:italic;color:var(--dourado);font-size:1rem;margin-bottom:8px;display:block;}
-.parte h4{font-size:1.15rem;margin-bottom:12px;}
-.parte p{font-size:.95rem;color:#555;}
-.beneficios-lista{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:30px;max-width:900px;margin:0 auto;}
-.beneficio{text-align:center;padding:20px;}
-.beneficio-icon{width:60px;height:60px;background:var(--bege);border:1px solid var(--dourado);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 18px;font-family:'Playfair Display',serif;color:var(--dourado);font-size:1.5rem;font-style:italic;}
-.beneficio h4{font-size:1.1rem;margin-bottom:10px;}
-.beneficio p{font-size:.92rem;color:#555;}
-.naoeh-section{background:var(--bege);}
-.naoeh-intro{max-width:780px;margin:0 auto 50px;text-align:center;font-size:1.05rem;color:#444;}
-.naoeh-lista{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;max-width:980px;margin:0 auto;}
-.naoeh-item{background:var(--branco);padding:24px 26px;border-radius:4px;border-left:3px solid var(--vermelho);display:flex;gap:14px;align-items:flex-start;box-shadow:0 4px 15px rgba(43,74,92,.04);}
-.naoeh-x{flex-shrink:0;width:28px;height:28px;background:var(--vermelho);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.9rem;font-weight:600;}
-.naoeh-item h4{font-size:1rem;margin-bottom:6px;color:var(--azul);}
-.naoeh-item p{font-size:.9rem;color:#555;line-height:1.55;}
-.bonus-section{background:var(--branco);position:relative;overflow:hidden;}
-.bonus-box{max-width:900px;margin:0 auto;background:linear-gradient(135deg,var(--azul) 0%,var(--azul-escuro) 100%);color:#fff;padding:60px 50px;border-radius:6px;position:relative;box-shadow:0 20px 60px rgba(43,74,92,.25);}
-.bonus-selo{position:absolute;top:-18px;right:30px;background:var(--dourado);color:#fff;padding:10px 20px;font-size:.75rem;letter-spacing:2px;text-transform:uppercase;border-radius:3px;font-weight:600;}
-.bonus-box h3{color:#fff;font-size:clamp(1.5rem,3vw,2rem);margin-bottom:14px;font-style:italic;}
-.bonus-box>p{color:rgba(255,255,255,.85);font-size:1rem;margin-bottom:30px;}
-.bonus-lista{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;margin:30px 0;}
-.bonus-item{background:rgba(255,255,255,.08);padding:24px;border-radius:4px;border:1px solid rgba(212,184,134,.3);}
-.bonus-item h4{color:var(--dourado-claro);font-size:1.05rem;margin-bottom:10px;font-style:italic;}
-.bonus-item p{color:rgba(255,255,255,.8);font-size:.88rem;}
-.bonus-final{background:rgba(212,184,134,.1);border-left:3px solid var(--dourado-claro);padding:22px 24px;margin-top:30px;border-radius:2px;font-size:.98rem;color:rgba(255,255,255,.9);font-style:italic;}
-.autora-section{background:var(--bege);}
-.autora-box{max-width:820px;margin:0 auto;background:var(--branco);padding:55px 45px;border-radius:4px;box-shadow:0 10px 30px rgba(43,74,92,.06);}
-.autora-header{text-align:center;margin-bottom:35px;padding-bottom:28px;border-bottom:1px solid var(--bege-escuro);}
-.autora-header h3{font-size:2rem;font-style:italic;margin-bottom:10px;}
-.autora-cargo{font-size:.75rem;letter-spacing:3px;text-transform:uppercase;color:var(--dourado);display:block;}
-.autora-box p{font-size:1rem;color:#555;margin-bottom:18px;text-align:justify;}
-.autora-box p.autora-destaque{text-align:center;font-style:italic;font-size:1.1rem;color:var(--azul);border-left:3px solid var(--dourado);padding:16px 20px;background:var(--bege);margin:25px 0;}
-.faq-section{background:var(--branco);}
-.faq-list{max-width:760px;margin:0 auto;}
-.faq-item{border-bottom:1px solid var(--bege-escuro);padding:20px 0;cursor:pointer;}
-.faq-q{display:flex;justify-content:space-between;align-items:center;gap:20px;font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--azul);font-weight:600;}
-.faq-q::after{content:"+";font-size:1.6rem;color:var(--dourado);transition:transform .3s;font-weight:300;}
-.faq-item.active .faq-q::after{transform:rotate(45deg);}
-.faq-a{max-height:0;overflow:hidden;transition:max-height .4s,padding .3s;color:#555;font-size:.98rem;}
-.faq-item.active .faq-a{max-height:400px;padding-top:14px;}
-.cta-final{background:var(--azul);color:var(--branco);text-align:center;padding:90px 20px;}
-.cta-final h2{color:var(--branco);font-size:clamp(1.6rem,3.5vw,2.4rem);font-style:italic;margin-bottom:20px;max-width:700px;margin-left:auto;margin-right:auto;}
-.cta-final p{max-width:600px;margin:0 auto 36px;color:rgba(255,255,255,.85);font-size:1.05rem;}
-.cta-final .btn-primary{max-width:400px;background:var(--dourado);}
-.cta-final .btn-primary:hover{background:var(--dourado-claro);color:var(--azul-escuro);}
-.cta-final .preco-new{color:var(--dourado-claro);margin-bottom:30px;}
-footer{background:var(--azul-escuro);color:rgba(255,255,255,.75);padding:60px 0 30px;text-align:center;}
-footer h4{color:var(--dourado-claro);font-size:.8rem;letter-spacing:3px;text-transform:uppercase;margin-bottom:20px;font-family:'Inter',sans-serif;font-weight:500;}
-.social{display:flex;justify-content:center;gap:20px;margin-bottom:40px;flex-wrap:wrap;}
-.social a{color:rgba(255,255,255,.85);font-size:.9rem;transition:all .2s;display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.06);padding:12px 22px;border-radius:50px;border:1px solid rgba(255,255,255,.12);}
-.social a:hover{color:var(--dourado-claro);background:rgba(184,147,90,.15);border-color:var(--dourado-claro);transform:translateY(-2px);}
-.social a svg{flex-shrink:0;}
-.suporte{margin-bottom:30px;font-size:.9rem;}
-.suporte a{color:var(--dourado-claro);font-weight:500;}
-.footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:24px;font-size:.75rem;color:rgba(255,255,255,.5);}
-.wpp-float{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 20px rgba(37,211,102,.45);z-index:99;transition:transform .2s;animation:pulse 2s infinite;}
-.wpp-float:hover{transform:scale(1.1);animation:none;}
-@keyframes pulse{0%{box-shadow:0 8px 20px rgba(37,211,102,.45),0 0 0 0 rgba(37,211,102,.5);}70%{box-shadow:0 8px 20px rgba(37,211,102,.45),0 0 0 15px rgba(37,211,102,0);}100%{box-shadow:0 8px 20px rgba(37,211,102,.45),0 0 0 0 rgba(37,211,102,0);}}
-@media (max-width:768px){
-  .hero-grid{grid-template-columns:1fr;gap:30px;}
-  .hero-img{order:-1;padding:30px 15px;}
-  .hero-img img{max-height:340px;}
-  section{padding:60px 0;}
-  nav ul{gap:16px;font-size:.8rem;}
-  .header-inner{justify-content:center;}
-  .logo{font-size:1.1rem;}
-  .urgencia{font-size:.8rem;padding:12px 15px;}
-  .timer{display:flex;justify-content:center;margin:8px 0 0;}
-  .autora-box{padding:40px 26px;}
-  .preco-new{font-size:2.2rem;}
-  .cta-final{padding:60px 20px;}
-  .bonus-box{padding:45px 28px;}
-  .bonus-selo{right:20px;font-size:.65rem;padding:8px 14px;}
-}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quando meu marido não obedece ao SENHOR | Grace Tulipe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #b89b5e; /* Dourado da capa */
+            --secondary-color: #f9f7f2; /* Bege claro fundo */
+            --text-dark: #4a4a4a; /* Cinza escuro da capa */
+            --text-light: #7a7a7a;
+            --white: #ffffff;
+            --accent-blue: #5d6d7e;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--secondary-color);
+            color: var(--text-dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+
+        /* Header */
+        header { padding: 30px 0; text-align: center; background-color: var(--white); border-bottom: 1px solid #eee; }
+        .logo-tulipa { width: 40px; margin-bottom: 10px; }
+        .brand-name { font-family: 'Cormorant Garamond', serif; font-size: 1.8rem; letter-spacing: 3px; text-transform: uppercase; color: var(--text-dark); }
+
+        /* Hero Section */
+        .hero { padding: 60px 0; text-align: center; background-color: var(--white); }
+        .book-cover { width: 100%; max-width: 350px; box-shadow: 0 20px 40px rgba(0,0,0,0.15); margin-bottom: 40px; border-radius: 4px; }
+        .hero h1 { font-size: 3rem; line-height: 1.1; margin-bottom: 20px; }
+        .hero p { font-size: 1.1rem; color: var(--text-light); max-width: 700px; margin: 0 auto 30px; }
+
+        /* Impact Text Section */
+        .impact-section { padding: 80px 0; background-color: var(--secondary-color); text-align: center; }
+        .impact-box { max-width: 800px; margin: 0 auto; }
+        .impact-section h2 { font-size: 2.5rem; margin-bottom: 30px; font-style: italic; }
+        .impact-section p { font-size: 1.15rem; margin-bottom: 20px; text-align: justify; }
+
+        /* What You Will Find */
+        .features { padding: 80px 0; background-color: var(--white); }
+        .section-title { text-align: center; font-size: 2.5rem; margin-bottom: 50px; position: relative; }
+        .section-title::after { content: ''; display: block; width: 50px; height: 2px; background: var(--primary-color); margin: 15px auto; }
+        
+        .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin-bottom: 50px; }
+        .feature-card { padding: 30px; border: 1px solid #eee; border-radius: 8px; transition: transform 0.3s; }
+        .feature-card:hover { transform: translateY(-5px); border-color: var(--primary-color); }
+        .feature-card h4 { font-size: 1.5rem; margin-bottom: 15px; color: var(--primary-color); }
+
+        .summary-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+        .summary-item { display: flex; align-items: center; gap: 15px; background: var(--secondary-color); padding: 20px; border-radius: 5px; }
+        .summary-item span { font-family: 'Cormorant Garamond', serif; font-size: 2rem; color: var(--primary-color); font-weight: bold; }
+
+        /* Bonus Section */
+        .bonus { padding: 80px 0; background-color: #f4f1ea; border: 2px dashed var(--primary-color); margin: 40px 20px; border-radius: 15px; }
+        .bonus-header { text-align: center; margin-bottom: 40px; }
+        .bonus-badge { background: var(--primary-color); color: white; padding: 5px 15px; border-radius: 20px; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; }
+        .bonus-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+        .bonus-item h4 { font-size: 1.3rem; margin-bottom: 10px; display: flex; align-items: center; gap: 10px; }
+        .bonus-item h4 i { color: var(--primary-color); }
+
+        /* About Author */
+        .about { padding: 80px 0; background-color: var(--white); }
+        .about-content { max-width: 800px; margin: 0 auto; text-align: center; }
+        .about-text h3 { font-size: 2rem; margin-bottom: 5px; }
+        .about-subtitle { color: var(--primary-color); font-weight: 600; margin-bottom: 25px; display: block; }
+        .about-text p { margin-bottom: 20px; text-align: justify; }
+        .about-quote { font-style: italic; color: var(--primary-color); margin: 30px 0; font-size: 1.2rem; font-family: 'Cormorant Garamond', serif; }
+
+        /* Testimonials */
+        .testimonials { padding: 80px 0; background-color: var(--secondary-color); }
+        .testimonial-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .testimonial-card { background: var(--white); padding: 40px; border-radius: 5px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); text-align: center; }
+        .stars { color: var(--primary-color); margin-bottom: 15px; }
+        .testimonial-card p { font-style: italic; margin-bottom: 20px; font-size: 0.95rem; }
+        .testimonial-card span { font-weight: 600; color: var(--text-dark); display: block; }
+
+        /* Pricing */
+        .pricing { padding: 100px 0; text-align: center; background-color: var(--white); }
+        .price-label { font-size: 1.1rem; letter-spacing: 2px; text-transform: uppercase; color: var(--primary-color); margin-bottom: 10px; }
+        .price-value { font-size: 4rem; font-family: 'Cormorant Garamond', serif; margin-bottom: 20px; }
+        .cta-button { display: inline-block; background-color: var(--primary-color); color: var(--white); padding: 22px 60px; text-decoration: none; font-weight: 600; border-radius: 50px; font-size: 1.3rem; transition: all 0.3s; box-shadow: 0 10px 20px rgba(184, 155, 94, 0.3); }
+        .cta-button:hover { transform: translateY(-3px); box-shadow: 0 15px 30px rgba(184, 155, 94, 0.4); background-color: #a68a4d; }
+        .payment-note { margin-top: 25px; font-size: 0.9rem; color: var(--text-light); }
+
+        /* Objections */
+        .objections { padding: 60px 0; background-color: var(--secondary-color); }
+        .objection-item { display: flex; align-items: flex-start; gap: 15px; max-width: 700px; margin: 0 auto 20px; background: var(--white); padding: 20px; border-radius: 8px; border-left: 4px solid var(--primary-color); }
+        .objection-item i { color: #e74c3c; margin-top: 5px; }
+
+        /* FAQ */
+        .faq { padding: 80px 0; background-color: var(--white); }
+        .faq-item { max-width: 700px; margin: 0 auto 15px; border-bottom: 1px solid #eee; padding-bottom: 15px; }
+        .faq-item h4 { font-size: 1.2rem; margin-bottom: 10px; color: var(--text-dark); cursor: pointer; }
+        .faq-item p { font-size: 0.95rem; color: var(--text-light); }
+
+        /* Footer */
+        footer { padding: 60px 0 30px; text-align: center; background: var(--white); border-top: 1px solid #eee; }
+        .social-links a { color: var(--text-dark); font-size: 1.8rem; margin: 0 15px; transition: color 0.3s; }
+        .social-links a:hover { color: var(--primary-color); }
+        .copyright { margin-top: 30px; font-size: 0.85rem; color: #999; }
+
+        /* WhatsApp Float */
+        .whatsapp-float { position: fixed; bottom: 30px; right: 30px; background-color: #25d366; color: white; width: 60px; height: 60px; border-radius: 50px; display: flex; align-items: center; justify-content: center; font-size: 30px; box-shadow: 2px 5px 15px rgba(0,0,0,0.2); z-index: 1000; text-decoration: none; transition: transform 0.3s; }
+        .whatsapp-float:hover { transform: scale(1.1); }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.2rem; }
+            .impact-section h2 { font-size: 1.8rem; }
+            .price-value { font-size: 3rem; }
+        }
+    </style>
 </head>
 <body>
 
-<div class="urgencia">
-  ⏰ <strong>OFERTA RELÂMPAGO</strong> — Promoção encerra em
-  <span class="timer">
-    <span id="h">00</span>:<span id="m">00</span>:<span id="s">00</span>
-  </span>
-</div>
-
-<header>
-  <div class="container header-inner">
-    <div class="logo">Grace Tulipe</div>
-    <nav>
-      <ul>
-        <li><a href="#inicio">Home</a></li>
-        <li><a href="#comprar">Digitais</a></li>
-        <li><a href="#autora">Grace Tulipe</a></li>
-      </ul>
-    </nav>
-  </div>
-</header>
-
-<section class="hero" id="inicio">
-  <div class="container">
-    <span class="hero-tag">Ebook Cristão · Edição Digital</span>
-    <div class="livro-titulo">
-      <h2 class="livro-nome">Quando meu marido não obedece ao SENHOR</h2>
-      <p class="livro-sub">Para esposas de homens cristãos que não vivem como Cristo</p>
-    </div>
-    <h1>"O homem que todos admiram na igreja é o mesmo que te fere no secreto?"</h1>
-    <p class="hero-sub">Um livro para a esposa cristã que sorri nos bancos da igreja, mas chora sozinha em casa. Você não está louca. E você não está sozinha.</p>
-
-    <div class="hero-grid">
-      <div class="hero-img">
-        <img src="capa-livro.jpg" alt="Capa do ebook Quando meu marido não obedece ao SENHOR">
-      </div>
-      <div class="hero-info">
-        <div class="preco-box">
-          <span class="preco-tag">Oferta de Lançamento</span>
-          <span class="preco-old">De R$ 67,00</span>
-          <div class="preco-new"><small>R$</small>37<small style="font-size:1.3rem;">,00</small></div>
-          <div class="preco-parc">à vista no PIX · entrega via WhatsApp</div>
+    <header>
+        <div class="container">
+            <!-- Logo Minimalista de Tulipa -->
+            <svg class="logo-tulipa" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M50 95C50 95 85 70 85 40C85 25 75 15 65 15C58 15 52 20 50 25C48 20 42 15 35 15C25 15 15 25 15 40C15 70 50 95 50 95Z" stroke="#b89b5e" stroke-width="4"/>
+                <path d="M50 25V95" stroke="#b89b5e" stroke-width="4"/>
+            </svg>
+            <div class="brand-name">Grace Tulipe</div>
         </div>
-        <a href="#comprar" class="btn-primary">Quero meu exemplar agora</a>
-        <p class="aviso">🔒 Produto Digital (PDF). Envio via WhatsApp após confirmação do PIX.</p>
-        <p class="aviso-horario">⏱ <strong>Horário de envio:</strong> segunda a sábado, das 8h às 18h. Compras feitas fora desse horário serão enviadas no próximo dia útil.</p>
-      </div>
-    </div>
-  </div>
-</section>
-<section class="valor-section">
-  <div class="container valor-grid">
-    <span class="section-tag">A Mulher Casada com uma Ilusão</span>
-    <h2 class="section-title">Você casou com um homem. Mas vive ao lado de uma ilusão.</h2>
-    <p>Ele ora em público. Ergue as mãos no louvor. Todos o admiram. Mas, entre quatro paredes, a mulher que prometeu amá-lo está se desfazendo em silêncio.</p>
-    <p>Você tenta ser a <em>"esposa virtuosa"</em>. Ora. Jejua. Cala. Perdoa. E ainda assim, a ferida continua sangrando — porque ninguém vê, ninguém acredita, ninguém ajuda.</p>
-    <p><strong>Este livro foi escrito para você.</strong> Não para te dizer o que fazer com ele. Mas para te lembrar do que Deus quer fazer em você.</p>
+    </header>
 
-    <div class="destaque-sogro">
-      <h3>O diferencial: o "Deus Sogro"</h3>
-      <p>Você não precisa ser o Espírito Santo do seu marido. Deus é o Sogro zeloso que cuida da filha quando o genro erra. Ele disciplina, corrige e conduz — enquanto você apenas descansa, ora e permanece. Este é um dos ensinos mais libertadores do livro.</p>
-    </div>
-  </div>
-</section>
-
-<section class="beneficios-section" id="beneficios">
-  <div class="container">
-    <span class="section-tag">O que você vai encontrar</span>
-    <h2 class="section-title">Uma jornada em 3 partes para te levar da dor à liberdade</h2>
-
-    <div class="partes">
-      <div class="parte">
-        <span class="parte-num">Parte I</span>
-        <h4>A Realidade do Casamento</h4>
-        <p>Reconhecer sem culpa o que você vive. Nomear a dor é o primeiro passo para Deus tocar nela.</p>
-      </div>
-      <div class="parte">
-        <span class="parte-num">Parte II</span>
-        <h4>Restauração e Espera</h4>
-        <p>Como orar, agir e esperar sem se perder no processo. O papel do "Deus Sogro" na sua história.</p>
-      </div>
-      <div class="parte">
-        <span class="parte-num">Parte III</span>
-        <h4>Foco em Jesus</h4>
-        <p>Sua identidade não é "esposa de fulano". Você é filha amada. E é nessa verdade que tudo se reconstrói.</p>
-      </div>
-    </div>
-
-    <div class="beneficios-lista">
-      <div class="beneficio">
-        <div class="beneficio-icon">I</div>
-        <h4>Fim da Idolatria</h4>
-        <p>Você vai parar de colocar seu marido no lugar que pertence a Cristo.</p>
-      </div>
-      <div class="beneficio">
-        <div class="beneficio-icon">II</div>
-        <h4>Discernimento Espiritual</h4>
-        <p>Aprenda a diferenciar submissão bíblica de silêncio doentio.</p>
-      </div>
-      <div class="beneficio">
-        <div class="beneficio-icon">III</div>
-        <h4>Identidade Reconstruída</h4>
-        <p>Redescubra quem você é aos olhos de Deus — independente da resposta dele.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="naoeh-section">
-  <div class="container">
-    <span class="section-tag">Atenção antes de comprar</span>
-    <h2 class="section-title">O Que Este Livro NÃO É</h2>
-    <p class="naoeh-intro">Este conteúdo rompe com clichês e abordagens superficiais do meio cristão, oferecendo um caminho de sobriedade e discernimento espiritual. Leia com atenção:</p>
-
-    <div class="naoeh-lista">
-      <div class="naoeh-item">
-        <div class="naoeh-x">✕</div>
-        <div>
-          <h4>Não é um manifesto de ruptura precipitada</h4>
-          <p>O livro não incentiva o fim do casamento como primeira opção ou sem critérios bíblicos rigorosos.</p>
+    <section class="hero">
+        <div class="container">
+            <img src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663613256449/cWtZcQPFBCebDWGi.jpg" alt="Capa do Livro" class="book-cover">
+            <h1>Quando meu marido não obedece ao SENHOR</h1>
+            <p>Para esposas de homens cristãos que não vivem como Cristo. Uma jornada de restauração, identidade e fé.</p>
+            <a href="#comprar" class="cta-button">QUERO MEU EXEMPLAR AGORA</a>
         </div>
-      </div>
-      <div class="naoeh-item">
-        <div class="naoeh-x">✕</div>
-        <div>
-          <h4>Não é um chamado à submissão cega</h4>
-          <p>A autora rejeita categoricamente a aceitação da opressão, do abuso ou do sofrimento silencioso que anula a dignidade da mulher.</p>
+    </section>
+
+    <section class="impact-section">
+        <div class="container">
+            <div class="impact-box">
+                <h2>A Mulher Casada com uma Ilusão</h2>
+                <p>Você casou com um homem. Mas vive ao lado de uma ilusão. Ele ora em público. Ergue as mãos no louvor. Todos o admiram. Mas, entre quatro paredes, a mulher que prometeu amá-lo está se desfazendo em silêncio.</p>
+                <p>Você tenta ser a "esposa virtuosa". Ora. Jejua. Cala. Perdoa. E ainda assim, a ferida continua sangrando — porque ninguém vê, ninguém acredita, ninguém ajuda.</p>
+                <p><strong>Este livro foi escrito para você.</strong> Não para te dizer o que fazer com ele. Mas para te lembrar do que Deus quer fazer em você.</p>
+                
+                <div style="margin-top: 40px; padding: 30px; background: #fff; border-radius: 10px;">
+                    <h4 style="color: var(--primary-color); margin-bottom: 15px;">O diferencial: o "Deus Sogro"</h4>
+                    <p style="text-align: center; margin-bottom: 0;">Você não precisa ser o Espírito Santo do seu marido. Deus é o Sogro zeloso que cuida da filha quando o genro erra. Ele disciplina, corrige e conduz — enquanto você apenas descansa, ora e permanece. Este é um dos ensinos mais libertadores do livro.</p>
+                </div>
+            </div>
         </div>
-      </div>
-      <div class="naoeh-item">
-        <div class="naoeh-x">✕</div>
-        <div>
-          <h4>Não é o antigo e vazio "apenas ore, irmã"</h4>
-          <p>O material foge de respostas mágicas ou simplistas para problemas graves como desvios de caráter e abusos.</p>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">O que você vai encontrar</h2>
+            <p style="text-align: center; margin-bottom: 40px;">Uma jornada em 3 partes para te levar da dor à liberdade</p>
+            
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h4>Parte I</h4>
+                    <p><strong>A Realidade do Casamento:</strong> Reconhecer sem culpa o que você vive. Nomear a dor é o primeiro passo para Deus tocar nela.</p>
+                </div>
+                <div class="feature-card">
+                    <h4>Parte II</h4>
+                    <p><strong>Restauração e Espera:</strong> Como orar, agir e esperar sem se perder no processo. O papel do "Deus Sogro" na sua história.</p>
+                </div>
+                <div class="feature-card">
+                    <h4>Parte III</h4>
+                    <p><strong>Foco em Jesus:</strong> Sua identidade não é "esposa de fulano". Você é filha amada. E é nessa verdade que tudo se reconstrói.</p>
+                </div>
+            </div>
+
+            <div class="summary-grid">
+                <div class="summary-item"><span>I</span> <p><strong>Fim da Idolatria:</strong> Você vai parar de colocar seu marido no lugar que pertence a Cristo.</p></div>
+                <div class="summary-item"><span>II</span> <p><strong>Discernimento Espiritual:</strong> Aprenda a diferenciar submissão bíblica de silêncio doentio.</p></div>
+                <div class="summary-item"><span>III</span> <p><strong>Identidade Reconstruída:</strong> Redescubra quem você é aos olhos de Deus.</p></div>
+            </div>
         </div>
-      </div>
-      <div class="naoeh-item">
-        <div class="naoeh-x">✕</div>
-        <div>
-          <h4>Não é uma solução rápida ou "separe-se logo"</h4>
-          <p>Não se trata de um atalho para crises conjugais, mas de um processo profundo de tratamento na alma da esposa.</p>
+    </section>
+
+    <section class="bonus">
+        <div class="container">
+            <div class="bonus-header">
+                <span class="bonus-badge">Incluso Gratuitamente</span>
+                <h2 style="margin-top: 15px;">Bônus Exclusivo: Mais que um livro, uma mentoria</h2>
+                <p style="max-width: 700px; margin: 15px auto;">Cada capítulo encerra com um campo exclusivo de Aconselhamento Bíblico Prático para te tirar da inércia.</p>
+            </div>
+            <div class="bonus-grid">
+                <div class="bonus-item">
+                    <h4><i class="fas fa-check-circle"></i> Tarefas Práticas</h4>
+                    <p>Exercícios específicos para ajudar a estabelecer limites saudáveis e reconstruir sua identidade em Cristo.</p>
+                </div>
+                <div class="bonus-item">
+                    <h4><i class="fas fa-check-circle"></i> Momentos de Oração</h4>
+                    <p>Guias de clamor para que você aprenda a derramar o coração diante de Deus com autoridade e fé.</p>
+                </div>
+                <div class="bonus-item">
+                    <h4><i class="fas fa-check-circle"></i> Versículos para Meditação</h4>
+                    <p>Passagens bíblicas selecionadas para fortalecer sua mente contra as mentiras da culpa e do medo.</p>
+                </div>
+            </div>
+            <p style="text-align: center; margin-top: 40px; font-style: italic; font-size: 0.95rem;">"Pare de ser a 'secretária do Espírito Santo' do seu marido e volte a descansar nos braços do Pai."</p>
         </div>
-      </div>
-      <div class="naoeh-item">
-        <div class="naoeh-x">✕</div>
-        <div>
-          <h4>Não é um guia para você ser o "Espírito Santo" do seu marido</h4>
-          <p>Você aprenderá que não é sua responsabilidade regenerar, convencer ou "salvar" o seu esposo; essa é uma obra exclusiva de Deus.</p>
+    </section>
+
+    <section class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Grace Tulipe</h3>
+                    <span class="about-subtitle">Escritora · Conselheira Bíblica</span>
+                    <p>Grace Tulipe é uma voz de esperança para mulheres que enfrentam o deserto de casamentos difíceis. Sua jornada não começou em berços de ouro espirituais, mas no terreno árido da rejeição e do abandono. Criada em um lar sem referências masculinas bíblicas, conheceu cedo o peso da ansiedade e do terror espiritual.</p>
+                    <p>Sua vida foi radicalmente transformada pela Graça aos 13 anos. No entanto, a caminhada cristã não a isentou de lutas profundas: enfrentou o diagnóstico de TAG e depressão grave, até compreender que nem mesmo o casamento poderia curar o que só o Evangelho alcança.</p>
+                    <p>Hoje, formada em Aconselhamento Bíblico pela Faculdade Teológica Batista de SP, ela une sua experiência de vida à profundidade teológica para apontar para Cristo, o único Marido perfeito da alma.</p>
+                    <p class="about-quote">"Escrevo não como quem atingiu a perfeição, mas como uma pecadora em santificação que descobriu a liberdade em JESUS e viu o vício do próprio marido ceder diante da cruz."</p>
+                </div>
+            </div>
         </div>
-      </div>
-      <div class="naoeh-item">
-        <div class="naoeh-x">✕</div>
-        <div>
-          <h4>Não é sobre "fazer de conta que não aconteceu"</h4>
-          <p>Restauração bíblica não significa ocultar o pecado ou ignorar as consequências reais das falhas dele.</p>
+    </section>
+
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Relatos de quem já foi tocada</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"Eu comecei a ler em um momento muito difícil… e sinceramente, não esperava ser tão tocada. Esse livro não fala só sobre casamento. Ele fala sobre nós."</p>
+                    <span>Aryane Montanhani</span>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"Ele fala sobre dor, frustração, silêncio… mas principalmente sobre voltar ao lugar certo: Deus. Me fez perceber o quanto eu estava tentando controlar situações que só Deus pode transformar."</p>
+                    <span>Silvia Maria</span>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"Me fez lembrar que, antes de ser esposa, eu preciso estar posicionada como filha. Foi como um resgate. Um abraço. Um despertar. Ele muda a forma como você se vê diante de Deus."</p>
+                    <span>Tatiana Souza</span>
+                </div>
+            </div>
         </div>
-      </div>
-      <div class="naoeh-item">
-        <div class="naoeh-x">✕</div>
-        <div>
-          <h4>Não é um sacrifício antibíblico</h4>
-          <p>Deus não exige da mulher uma resignação que coloque a sua vida ou a de seus filhos em risco real e contínuo.</p>
+    </section>
+
+    <section id="comprar" class="pricing">
+        <div class="container">
+            <div class="price-label">Preço de Lançamento</div>
+            <div class="price-value">R$ 37,00</div>
+            <p style="margin-bottom: 30px;">Acesso imediato ao livro digital (PDF)</p>
+            <a href="https://pay.kiwify.com.br/KTmYKyz" class="cta-button">COMPRAR AGORA</a>
+            <p class="payment-note"><i class="fas fa-check-circle"></i> Assim que o pagamento é realizado, o PDF é enviado automaticamente por e-mail.</p>
         </div>
-      </div>
-      <div class="naoeh-item">
-        <div class="naoeh-x">✕</div>
-        <div>
-          <h4>Não é "autoajuda gospel" para o marido perfeito</h4>
-          <p>O objetivo não é moldar o homem à sua imagem, mas sim focar na sua fidelidade individual a Cristo.</p>
+    </section>
+
+    <section class="objections">
+        <div class="container">
+            <h2 class="section-title" style="font-size: 1.8rem;">O Que Este Livro NÃO É</h2>
+            <div class="objection-item">
+                <i class="fas fa-times-circle"></i>
+                <p><strong>Não é o velho e vazio 'apenas ore, irmã'</strong> — você vai encontrar caminhos reais e práticos.</p>
+            </div>
+            <div class="objection-item">
+                <i class="fas fa-times-circle"></i>
+                <p><strong>Não é um incentivo ao divórcio</strong> — é sobre sua identidade em Cristo, independente da resposta dele.</p>
+            </div>
+            <div class="objection-item">
+                <i class="fas fa-times-circle"></i>
+                <p><strong>Não é submissão cega</strong> — discernimento espiritual tem nome e forma aqui.</p>
+            </div>
         </div>
-      </div>
-      <div class="naoeh-item">
-        <div class="naoeh-x">✕</div>
-        <div>
-          <h4>Não é sobre autorrealização ou fotos perfeitas</h4>
-          <p>O casamento é apresentado como uma "oficina de santificação", e não como um acessório para gerar aparências de felicidade no Instagram.</p>
+    </section>
+
+    <section class="faq">
+        <div class="container">
+            <h2 class="section-title">Perguntas Frequentes</h2>
+            <div class="faq-item">
+                <h4>Como eu recebo o ebook depois que pagar?</h4>
+                <p>O envio é automático para o seu e-mail cadastrado na Kiwify assim que o pagamento for aprovado.</p>
+            </div>
+            <div class="faq-item">
+                <h4>E se eu ainda não sou casada? Esse livro serve pra mim?</h4>
+                <p>Sim! Ele ajuda a construir uma base espiritual sólida antes mesmo de entrar em um matrimônio.</p>
+            </div>
+            <div class="faq-item">
+                <h4>Posso imprimir o livro?</h4>
+                <p>Sim, o arquivo é um PDF de alta qualidade pronto para impressão pessoal.</p>
+            </div>
+            <div class="faq-item">
+                <h4>Demora quanto tempo para receber?</h4>
+                <p>Pagamentos via PIX ou Cartão são liberados em poucos minutos.</p>
+            </div>
         </div>
-      </div>
-    </div>
-  </div>
-</section>
+    </section>
 
-<section class="bonus-section">
-  <div class="container">
-    <span class="section-tag">Bônus Exclusivo</span>
-    <h2 class="section-title">Mais que um livro: uma mentoria individual</h2>
-
-    <div class="bonus-box">
-      <span class="bonus-selo">✨ Incluso gratuitamente</span>
-      <h3>Aconselhamento Bíblico Prático em cada capítulo</h3>
-      <p>Este material foi desenhado para ser muito mais do que uma leitura passiva. No deserto do casamento, a teoria sozinha pode parecer distante. Por isso, <strong style="color:var(--dourado-claro);">cada capítulo encerra com um campo exclusivo de Aconselhamento Bíblico Prático</strong>. Ao final de cada etapa da sua jornada, você encontrará:</p>
-
-      <div class="bonus-lista">
-        <div class="bonus-item">
-          <h4>✓ Tarefas Práticas</h4>
-          <p>Exercícios específicos para tirar você da inércia, ajudando a estabelecer limites saudáveis e a reconstruir sua identidade em Cristo.</p>
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="https://www.instagram.com/gracetullipe/" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/@gracetullipe?_r=1&_t=ZS-95vVu9rkLpc" target="_blank"><i class="fab fa-tiktok"></i></a>
+            </div>
+            <p class="copyright">Grace Tulipe © 2026 — Todos os direitos reservados.</p>
         </div>
-        <div class="bonus-item">
-          <h4>✓ Momentos de Oração</h4>
-          <p>Guias de clamor para que você aprenda a derramar o coração diante de Deus com autoridade, honestidade e fé.</p>
-        </div>
-        <div class="bonus-item">
-          <h4>✓ Versículos para Meditação</h4>
-          <p>Passagens bíblicas selecionadas para fortalecer sua mente contra as mentiras da culpa e do medo.</p>
-        </div>
-      </div>
+    </footer>
 
-      <div class="bonus-final">
-        Esse bônus transforma o ebook em uma verdadeira experiência de mentoria, oferecendo as ferramentas necessárias para aplicar a sobriedade teológica diretamente na realidade do seu lar. É o suporte que você precisa para parar de ser a "secretária do Espírito Santo" do seu marido e voltar a descansar nos braços do Pai.
-      </div>
-    </div>
-  </div>
-</section>
-<section class="passos-section" id="comprar">
-  <div class="container">
-    <span class="section-tag">Compre em 3 passos simples</span>
-    <h2 class="section-title">Seu exemplar está a um PIX de distância</h2>
-
-    <div class="passos">
-      <div class="passo">
-        <div class="passo-num">1</div>
-        <h3>Preencha seus dados</h3>
-        <div class="form-group">
-          <label for="nome">Seu Nome</label>
-          <input type="text" id="nome" placeholder="Ex: Maria Silva" required>
-        </div>
-        <div class="form-group">
-          <label for="email">Seu E-mail</label>
-          <input type="email" id="email" placeholder="seuemail@exemplo.com" required>
-        </div>
-      </div>
-
-      <div class="passo">
-        <div class="passo-num">2</div>
-        <h3>Faça o PIX no Mercado Pago</h3>
-        <div class="valor-pix">R$ 37,00</div>
-        <div class="pix-box">
-          <div class="pix-label">Chave PIX (E-mail)</div>
-          <div class="pix-valor" id="pix-key">gracetulipeescritora.org@gmail.com</div>
-          <button type="button" class="btn-copy" onclick="copiarPix()">📋 Copiar Chave PIX</button>
-          <div class="msg-feedback" id="feedback-pix">✓ Chave copiada com sucesso!</div>
-        </div>
-        <p style="font-size:.85rem;color:#666;margin-top:10px;">Abra o app do seu banco, cole a chave, confirme o valor de <strong>R$ 37,00</strong> e guarde o comprovante.</p>
-      </div>
-
-      <div class="passo">
-        <div class="passo-num">3</div>
-        <h3>Envie o comprovante e receba o ebook</h3>
-        <p style="margin-bottom:20px;color:#555;font-size:.95rem;">Clique no botão abaixo. Seus dados já serão enviados automaticamente junto com uma mensagem pronta. Basta anexar o comprovante do PIX.</p>
-        <button type="button" class="btn-primary" onclick="finalizarPedido()">📱 Finalizar pedido no WhatsApp</button>
-        <p class="aviso-horario">⏱ Envio pelo WhatsApp das <strong>8h às 18h</strong> (seg. a sáb.). Fora desse horário, você receberá no próximo dia útil.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="autora-section" id="autora">
-  <div class="container">
-    <span class="section-tag">Sobre a autora</span>
-    <h2 class="section-title">Grace Tulipe</h2>
-
-    <div class="autora-box">
-      <div class="autora-header">
-        <h3>Grace Tulipe</h3>
-        <span class="autora-cargo">Escritora · Conselheira Bíblica</span>
-      </div>
-
-      <p>Grace Tulipe é uma voz de esperança para mulheres que enfrentam o deserto de casamentos difíceis. Sua jornada não começou em berços de ouro espirituais, mas no terreno árido da rejeição e do abandono. Criada em um lar sem referências masculinas bíblicas e marcada pelo abandono paterno, conheceu cedo o peso da ansiedade e do terror espiritual.</p>
-
-      <p>Sua vida foi radicalmente transformada pela Graça aos 13 anos, quando encontrou em uma igreja simples o amor que o mundo lhe negara. No entanto, a caminhada cristã não a isentou de lutas profundas: enfrentou o diagnóstico de Transtorno de Ansiedade Generalizada (TAG) e depressão grave, até compreender que nem mesmo o casamento poderia curar o que só o Evangelho alcança.</p>
-
-      <p>Hoje, esposa e mãe sob cuidado pastoral, Grace une sua experiência de vida à profundidade teológica. Formada em Aconselhamento Bíblico pela Faculdade Teológica Batista de São Paulo, ela crê que a Escritura é suficiente para restaurar a alma e corrigir os caminhos.</p>
-
-      <p class="autora-destaque">"Escrevo não como quem atingiu a perfeição, mas como uma pecadora em santificação que descobriu a liberdade em JESUS e viu o vício do próprio marido ceder diante da cruz."</p>
-
-      <p>Sua missão é clara: apontar para Cristo, o único Marido perfeito da alma.</p>
-    </div>
-  </div>
-</section>
-
-<section class="faq-section">
-  <div class="container">
-    <span class="section-tag">Perguntas frequentes</span>
-    <h2 class="section-title">Ainda tem dúvidas? Talvez eu já tenha respondido aqui.</h2>
-
-    <div class="faq-list">
-      <div class="faq-item" onclick="this.classList.toggle('active')">
-        <div class="faq-q">Como eu recebo o ebook depois que pagar?</div>
-        <div class="faq-a">Assim que você enviar o comprovante do PIX pelo WhatsApp, eu mesma (ou minha equipe) te envio o arquivo em PDF diretamente pelo WhatsApp. Você poderá ler no celular, no computador ou em qualquer leitor de PDF.</div>
-      </div>
-
-      <div class="faq-item" onclick="this.classList.toggle('active')">
-        <div class="faq-q">E se eu ainda não sou casada? Esse livro serve pra mim?</div>
-        <div class="faq-a">Sim, e talvez seja um dos melhores momentos para lê-lo. Este livro não é apenas sobre casamento: é sobre identidade em Cristo, discernimento espiritual e sobre reconhecer sinais que podem te ajudar a não entrar em uma relação que te destruirá depois. Muitas solteiras têm relatado que o livro mudou a forma como enxergam o namoro e a escolha de um marido.</div>
-      </div>
-
-      <div class="faq-item" onclick="this.classList.toggle('active')">
-        <div class="faq-q">Posso imprimir o livro?</div>
-        <div class="faq-a">Sim! Como é um PDF, você pode imprimir para uso pessoal e fazer anotações à vontade.</div>
-      </div>
-
-      <div class="faq-item" onclick="this.classList.toggle('active')">
-        <div class="faq-q">Demora quanto tempo para receber?</div>
-        <div class="faq-a">O envio é feito manualmente de <strong>segunda a sábado, das 8h às 18h</strong>, após a confirmação do PIX. Se você comprar fora desse horário (à noite, domingo ou feriado), receberá seu ebook no próximo dia útil pela manhã. Fique tranquila: seu exemplar sempre chega. 💛</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="cta-final">
-  <div class="container">
-    <span class="section-tag" style="color:var(--dourado-claro);">Última chamada</span>
-    <h2>Você pode continuar carregando essa dor sozinha. Ou começar a curar hoje.</h2>
-    <p>Por menos do que uma pizza, você leva para casa o livro que pode transformar sua forma de orar, esperar e existir em Cristo.</p>
-    <div class="preco-new" style="color:var(--dourado-claro);"><small>R$</small>37<small style="font-size:1.3rem;">,00</small></div>
-    <a href="#comprar" class="btn-primary">Quero meu exemplar agora</a>
-  </div>
-</section>
-
-<footer>
-  <div class="container">
-    <h4>Nos acompanhe</h4>
-    <div class="social">
-      <a href="https://instagram.com/gracetulipe" target="_blank" aria-label="Instagram">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-        <span>@gracetulipe</span>
-      </a>
-      <a href="https://tiktok.com/@gracetullipe" target="_blank" aria-label="TikTok">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-5.2 1.74 2.89 2.89 0 012.31-4.64 2.93 2.93 0 01.88.13V9.4a6.84 6.84 0 00-1-.05A6.33 6.33 0 005.8 20.1a6.34 6.34 0 0010.86-4.43v-7a8.16 8.16 0 004.77 1.52v-3.4a4.85 4.85 0 01-1.84-.1z"/></svg>
-        <span>@gracetullipe</span>
-      </a>
-    </div>
-    <div class="suporte">
-      Precisa de ajuda? <a href="https://wa.me/5519983387725" target="_blank">Fale no WhatsApp: (19) 98338-7725</a>
-    </div>
-    <div class="footer-bottom">
-      © 2025 Grace Tulipe — Todos os direitos reservados.<br>
-      Este site não faz parte do Facebook ou Google. Produto 100% digital entregue por WhatsApp.
-    </div>
-  </div>
-</footer>
-
-<a href="https://wa.me/5519983387725?text=Olá%20Grace!%20Tenho%20uma%20dúvida%20sobre%20o%20ebook." class="wpp-float" target="_blank" title="Fale no WhatsApp" aria-label="WhatsApp">
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="30" height="30" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
-</a>
-
-<script>
-function iniciarTimer(){
-  const FIM = 24*60*60*1000;
-  let alvo = localStorage.getItem('timerAlvo');
-  if(!alvo || parseInt(alvo) < Date.now()){
-    alvo = Date.now() + FIM;
-    localStorage.setItem('timerAlvo', alvo);
-  }
-  function tick(){
-    const restante = parseInt(alvo) - Date.now();
-    if(restante <= 0){
-      localStorage.removeItem('timerAlvo');
-      iniciarTimer();
-      return;
-    }
-    const h = Math.floor(restante/(1000*60*60));
-    const m = Math.floor((restante%(1000*60*60))/(1000*60));
-    const s = Math.floor((restante%(1000*60))/1000);
-    document.getElementById('h').textContent = String(h).padStart(2,'0');
-    document.getElementById('m').textContent = String(m).padStart(2,'0');
-    document.getElementById('s').textContent = String(s).padStart(2,'0');
-  }
-  tick();
-  setInterval(tick,1000);
-}
-iniciarTimer();
-
-function copiarPix(){
-  const chave = 'gracetulipeescritora.org@gmail.com';
-  navigator.clipboard.writeText(chave).then(()=>{
-    const fb = document.getElementById('feedback-pix');
-    fb.classList.add('show');
-    setTimeout(()=>fb.classList.remove('show'),2500);
-  }).catch(()=>{
-    alert('Chave PIX: '+chave);
-  });
-}
-
-function finalizarPedido(){
-  const nome = document.getElementById('nome').value.trim();
-  const email = document.getElementById('email').value.trim();
-  if(!nome || !email){
-    alert('Por favor, preencha seu nome e e-mail no Passo 1 antes de finalizar o pedido. 💛');
-    document.getElementById('nome').focus();
-    document.getElementById('comprar').scrollIntoView({behavior:'smooth'});
-    return;
-  }
-  const msg = `Olá Grace! Meu nome é ${nome} e meu e-mail é ${email}. Já fiz o PIX de R$ 37,00 para o Mercado Pago e estou enviando o comprovante aqui para receber meu livro.`;
-  const url = `https://wa.me/5519983387725?text=${encodeURIComponent(msg)}`;
-  window.open(url,'_blank');
-}
-</script>
+    <a href="https://wa.me/5519983387725?text=Olá,%20tenho%20uma%20dúvida%20sobre%20o%20livro" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
 
 </body>
 </html>
